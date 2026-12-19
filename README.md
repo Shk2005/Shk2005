@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">
+  <a href="https://shk2005.github.io/services/">Services</a>
+  &nbsp;&middot;&nbsp;
   <a href="https://shk2005.github.io/">Links</a>
   &nbsp;&middot;&nbsp;
   <a href="https://shk2005.github.io/srinath-portfolio/">Portfolio</a>
