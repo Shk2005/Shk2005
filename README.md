@@ -69,8 +69,8 @@ I build AI agent workflows, code-rendered video tools, and AI search systems fro
 ### Recently updated
 
 <!-- recent-activity:start -->
-- [Shk2005.github.io](https://github.com/Shk2005/Shk2005.github.io) (2026-11-27): Add original code-motion-studio repo to ADDITIONAL_REPOS
-- [motion-preflight-qa](https://github.com/Shk2005/motion-preflight-qa) (2026-11-27): Link original companion engine code-motion-studio
+- [Shk2005.github.io](https://github.com/Shk2005/Shk2005.github.io) (2026-12-20): Update Beat-Sync copy to reflect real online SFX intake and...
+- [motion-preflight-qa](https://github.com/Shk2005/motion-preflight-qa) (2026-12-19): docs: update Motion Preflight QA Agensi link to canonical slug
 - [code-motion-studio](https://github.com/Shk2005/code-motion-studio) (2026-11-27): Initial release: deterministic 60fps HTML-to-MP4 motion studio
 - [srinath-portfolio](https://github.com/Shk2005/srinath-portfolio) (2026-11-25): Add v2.0 studio cover and portfolio README
 <!-- recent-activity:end -->
